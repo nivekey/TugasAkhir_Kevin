@@ -1,0 +1,524 @@
+[0]      ANALISIS DATA RUMAH SAKIT DAN PREDIKSI KUNJUNGAN PASIEN MELALUI METODE MACHINE LEARNING
+[3] TUGAS AKHIR
+[6] Diajukan untuk Memenuhi Persyaratan Akademik dalam
+[7] Menyelesaikan Pendidikan pada Program Studi
+[8] S1 Teknik Informatika Universitas Kristen Maranatha
+[10] Oleh
+[11]      Kevin Yudo Permata
+[12]      2372065
+[16] PROGRAM STUDI S1 TEKNIK INFORMATIKA
+[17] FAKULTAS TEKNOLOGI DAN REKAYASA CERDAS
+[18] UNIVERSITAS KRISTEN MARANATHA
+[19] BANDUNG
+[20]      2026
+[21] LEMBAR PENGESAHAN
+[23]      Analisis Data Rumah Sakit dan Prediksi Kunjungan Pasien melalui Metode Machine Learning
+[25] Dengan ini, saya menyatakan bahwaisi CD ROM Laporan Penelitian sama dengan hasil revisi akhir
+[27] Bandung, Tanggal Bulan Tahun
+[29] (Kevin Yudo Permata)
+[30] (2372065)
+[32] Menyetujui,
+[33] Pembimbing I
+[34] Pembimbing II (Jika Ada)
+[39] Nama dan Gelar Dosen
+[40] Nama dan Gelar Dosen
+[41] NIK: NIK Dosen
+[42] NIK: NIK Dosen
+[45] Penguji I
+[46] Penguji II (Jika Ada)
+[51] Nama dan Gelar Dosen
+[52] Nama dan Gelar Dosen
+[53] NIK: NIK Dosen
+[54] NIK: NIK Dosen
+[56] Mengetahui,
+[57] Ketua Program Studi S1 Teknik Informatika
+[60] Nama dan Gelar Ka. Prodi
+[61] NIK: NIK Ka. Prodi
+[62] PERNYATAAN ORISINALITAS LAPORAN PENELITIAN
+[64] Dengan ini, saya yang bertanda tangan di bawah ini:
+[65] Nama
+[66] :
+[67] Kevin Yudo Permata
+[68] NRP
+[69] :
+[70] 2372065
+[71] Fakultas/ Program Studi
+[72] :
+[73] Teknologi dan Rekayasa Cerdas / S1 Teknik Informatika
+[75] Menyatakan bahwa laporan penelitian ini adalah benar merupakan hasil karya saya sendiri dan bukan duplikasi dari orang lain.
+[77] Apabila pada masa mendatang diketahui bahwa pernyataan ini tidak benar adanya, saya bersedia menerima sanksi yang diberikan dengan segala konsekuensinya.
+[79] Demikian pernyataan ini saya buat.
+[83] Bandung, Tanggal Bulan Tahun
+[88] Kevin Yudo Permata
+[89] NRP:      2372065
+[91] PERNYATAAN PUBLIKASI LAPORAN PENELITIAN
+[93] Saya yang bertanda tangan di bawah ini:
+[94] Nama
+[95] :
+[96] Kevin Yudo Permata
+[97] NRP
+[98] :
+[99] 2372065
+[100] Fakultas/ Program Studi
+[101] :
+[102] Teknologi dan Rekayasa Cerdas /S1 Teknik Informatika
+[104] Dengan ini, saya menyatakan bahwa:
+[105] Demi perkembangan ilmu pengetahuan, saya menyetujui untuk memberikan kepada Universitas Kristen Maranatha Hak Bebas Royalti non eksklusif (Non Exclusive Royalty Free Right) atas laporan penelitian saya yang berjudul judul penelitian.
+[106] Universitas Kristen Maranatha Bandung berhak menyimpan, mengalihmediakan/ mengalihformatkan, mengelola dalam bentuk pangkalan data (database), mendistribusikannya, serta menampilkannya dalam bentuk softcopy untuk kepentingan akademis tanpa perlu meminta izin dari saya selama tetap mencantumkan nama saya sebagai penulis/ pencipta.
+[107] Saya bersedia dan menjamin untuk menanggung secara pribadi tanpa melibatkan pihak Universitas Kristen Maranatha Bandung, segala bentuk tuntutan hukum yang timbul atas pelanggaran hak cipta dalam karya ilmiah saya ini.
+[109] Demikian pernyataan ini saya buat dengan sebenarnya dan untuk dapat dipergunakan sebagaimana mestinya.
+[111] Bandung, Tanggal Bulan Tahun
+[115] Kevin Yudo Permata
+[116] NRP: 2372065
+[117] PRAKATA
+[119] Isi prakata harus terstruktur, dengan saran isi urutan sebagai berikut:
+[120] Ucapan syukur kepada Tuhan Yang Maha Esa
+[121] Penjelasan mengenai adanya tugas karya ilmiah, tujuan subjektif. Contoh: untuk gelar S1/ D3 untuk syarat kelulusan
+[122] Penjelasan pelaksanaan pembimbing karya ilmiah. Contoh: satu kalimat tentang judul
+[123] Intro tentang arahan, bimbingan, bantuan dalam penyusunan karya ilmiah (Ucapan terima kasih kepada dosen pembimbing)
+[124] Ucapan terima kasih kepada pihak-pihak dimulai dari unit tertinggi (Dekan, Ketua Program Studi, Koordinator KP/ TA, dosen-dosen sampai dengan rekan-rekan mahasiswa). Ucapan terima kasih kepada dosen wajib dilengkapi dengan gelarnya.
+[125] Pernyataan keterbukaan terhadap kritik dan saran
+[126] Harapan. Contoh: dengan adanya penelitian ini diharapkan
+[127] Kata mutiara, dll.
+[130] Bandung, tanggal bulan tahun
+[136] Kevin Yudo Permata
+[137] ABSTRAK
+[139] (Style: abstrak) Jumlah kata pada abstrak adalah 150-200 kata. Gunakanlah style abstrak. Pada prinsipnya, abstrak akan memberikan rangkuman dari laporan Anda secara keseluruhan. Jika seseorang membaca abstrak, maka pembaca akan tahu apa keseluruhan isi laporan dari latar belakang sampai simpulan dan saran. Abstrak disarankan untuk memuat hal-hal berikut ini yaitu pokok masalah yang dibahas (Mengapa melakukan KP/ TA dengan topik ini?); tujuan pembahasan (Apa yang ingin dicapai?); teori yang digunakan, sumber data; metode dan teknik penelitian (metode adalah cara menganalisis/ memecahkan sedangkan teknik penelitian adalah cara pengumpulan data); temuan ilmiah/ jawaban pembahasan/ hasil dan simpulan yang dicapai.
+[141] Kata kunci: frase 1, frase 2, dst. (maksimum 6, urutkan abjad)
+[142] ABSTRACT
+[144] (Style: Abstract) Jumlah kata pada abstract adalah 150-200 kata. Abstract Bahasa Inggris harus dibuat sesuai dengan abstrak Bahasa Indonesia-nya. Harap menggunakan English grammar yang baik dan benar. Tidak disarankan menggunakan Google Translate karena belum tentu sesuai dengan kalimat yang dimaksud. Namun Google Translate bisa membantu Anda untuk mencari kata-kata yang Anda tidak tahu Bahasa Inggris-nya.
+[146] Keywords: phrase 1, phrase 2, etc. (max 6 phrases, sorted alphabetically)
+[148] DAFTAR ISI
+[149] LEMBAR PENGESAHANi
+[150] PERNYATAAN ORISINALITAS LAPORAN PENELITIANii
+[151] PERNYATAAN PUBLIKASI LAPORAN PENELITIANiii
+[152] PRAKATAiv
+[153] ABSTRAKv
+[154] ABSTRACTvi
+[155] DAFTAR ISIvii
+[156] DAFTAR GAMBARix
+[157] DAFTAR TABELx
+[158] DAFTAR NOTASI/ LAMBANGxi
+[159] DAFTAR SINGKATANxii
+[160] DAFTAR ISTILAHxiii
+[161] BAB 1PENDAHULUAN1
+[162] 1.1Latar Belakang1
+[163] 1.2Rumusan Masalah3
+[164] 1.3Tujuan Pembahasan3
+[165] 1.4Ruang Lingkup4
+[166] 1.5Sumber Data5
+[167] 1.6Sistematika Penyajian5
+[168] BAB 2KAJIAN TEORI6
+[169] 2.1Dashboard6
+[170] 2.2Machine Learning6
+[171] 2.3Random Forest7
+[172] 2.4eXtreme Gradient Boosting (XGBoost)8
+[173] 2.5Recurrent Neural Network (RNN)9
+[174] 2.6Metrik Evaluasi Kinerja Model Regresi11
+[175] 2.7Penelitian Sebelumnya13
+[176] BAB 3ANALISIS DAN RANCANGAN SISTEM16
+[177] 3.1Analisis Masalah dan Kebutuhan16
+[178] 3.2Rancangan Arsitektur Sistem18
+[179] 3.3Dataset Penelitian21
+[180] 3.4Analisis Data Eksploratif22
+[181] 3.5Pra-pemrosesan Data25
+[182] 3.6Perancangan Skenario Model Regresi26
+[183] 3.7Skema Evaluasi Model28
+[184] BAB 4IMPLEMENTASI30
+[185] 4.1Sub Topik Bab 430
+[186] 4.2Sub Topik Bab 430
+[187] 4.3Sub Topik Bab 430
+[188] BAB 5PENGUJIAN31
+[189] 5.1Sub Topik Bab 531
+[190] 5.2Pengujian Black Box31
+[191] 5.3Pengujian White Box31
+[192] 5.4User Acceptance Test31
+[193] 5.5Benchmarking31
+[194] BAB 6SIMPULAN DAN SARAN32
+[195] 6.1Simpulan32
+[196] 6.2Saran32
+[197] DAFTAR PUSTAKA33
+[201] DAFTAR GAMBAR
+[203] Gambar 2.1 Arsitektur model Random Forest [10]8
+[204] Gambar 2.2 Arsitektur model eXtreme Gradient Boosting [12]9
+[205] Gambar 2.3 Arsitektur model Recurrent Neural Network [14]10
+[206] Gambar 3.1 Flowchart Pemrosesan Data dan Pelatihan Model19
+[207] Gambar 3.2 Flowchart Visualisasi Luaran Data Pada Dasbor20
+[208] Gambar 3.3 Grafik Batang Total Permintaan Pasien Per Layanannya23
+[209] Gambar 3.4 Grafik Garis Permintaan Pasien Mingguan Per Unit Layanan23
+[210] Gambar 3.5 Grafik Garis Analisis Perbandingan Permintaan Pasien dan Ketersediaan Tempat Tidur24
+[211] Gambar 3.6 Matriks Autokorelasi Permintaan Pasien Per Layanan24
+[214] DAFTAR TABEL
+[216] Tabel 3.1 Cuplikan Data pada CSV services_weekly21
+[217] Tabel 3.2 Struktur Dataset Services Weekly22
+[218] Tabel 3.3 Rancangan Konfigurasi Parameter Skenario Awal (Run 01)26
+[220] DAFTAR NOTASI/ LAMBANG
+[222] Jenis
+[223] Notasi/ Lambang
+[224] Nama
+[225] Arti
+[226] BPMN 2.0
+[227] Isi dengan gambar notasinya
+[230] DFD
+[234] ERD
+[238] UML
+[246] Dst.
+[251] Referensi:
+[252] Notasi/ Lambang BPMN 2.0 dari Object Management Group [1]
+[253] Notasi/ Lambang DFD dari ....
+[254] Notasi/ Lambang ERD dari ....
+[255] Dst.
+[257] DAFTAR SINGKATAN
+[259] ERD
+[260] Entity Relationship Diagram
+[261] MMJar
+[262] Multi Media Jaringan
+[263] RPL
+[264] Rekayasa Perangkat Lunak
+[265] SI
+[266] Sistem Informasi
+[267] UML
+[268] Unified Modelling Languange
+[271] Dst ...
+[274] DAFTAR ISTILAH
+[276] Audit
+[277] Pemeriksaan dengan seksama pada sebuah organisasi dengan pencarian bukti nyata berupa dokumen fisik atau elektronik untuk pembuktiannya.
+[278] Supply Chain Management
+[279] “Manajemen pengelolaan bahan baku, dari industri hilir ke hulu .... “ [x]
+[282] Dst.
+[285] PENDAHULUAN
+[287] Latar Belakang 
+[288] Pemanfaatan dashboard analitik merupakan salah satu cara rumah sakit mengubah data operasional menjadi informasi yang mudah dipahami oleh pengambil keputusan. Dashboard layanan kesehatan berpotensi meningkatkan pemahaman, pengambilan keputusan, dan komunikasi antarpihak [1]. Visualisasi deskriptif, misalnya tren kunjungan pasien, tingkat keterisian tempat tidur (Bed Occupancy Rate/BOR), dan capaian terhadap target, membantu manajemen mengenali hambatan operasional dengan lebih cepat. Meskipun demikian, kajian terhadap praktik perancangan dashboard kesehatan menunjukkan bahwa panduan yang tersedia masih terbatas dan masih terdapat kesenjangan, terutama pada kualitas data dan integrasi dengan organisasi [1]. Dengan demikian, dashboard perlu dirancang secara terarah agar benar-benar bermanfaat bagi pemangku kepentingan, termasuk di Rumah Sakit Maranatha.
+[289] Dashboard yang hanya bersifat deskriptif menggambarkan kondisi yang telah terjadi sehingga belum membantu manajemen mengantisipasi kebutuhan pada periode berikutnya. Penambahan kemampuan prediktif berbasis machine learning menjadi relevan untuk menjawab kebutuhan tersebut. Sebagai contoh, strategi berbasis machine learning telah dikembangkan untuk meramalkan kebutuhan tempat tidur rawat inap secara mingguan guna mendukung perencanaan sumber daya, dengan nilai kesalahan persentase absolut rata-rata (Mean Absolute Percentage Error/MAPE) berkisar antara 0,49% dan 4,10% pada periode pengujian [2]. Dengan demikian, prediksi permintaan layanan dan kebutuhan tempat tidur dapat melengkapi dashboard deskriptif sebagai dasar perencanaan yang lebih proaktif.
+[290] Ketersediaan tempat tidur yang selaras dengan permintaan rawat inap merupakan salah satu penentu mutu pelayanan di rumah sakit. Apabila volume pasien melampaui kapasitas, waktu tunggu pasien bertambah panjang, tindakan elektif tertunda, serta kemungkinan terjadinya kejadian nyaris cedera dan insiden keselamatan pasien meningkat [2]. Kedatangan pasien yang berfluktuasi dan sulit dipastikan juga menyulitkan manajemen dalam menyesuaikan kapasitas secara tepat waktu dan cenderung menambah beban kerja tenaga kesehatan. Oleh karena itu, kemampuan memperkirakan kebutuhan tempat tidur sebelum lonjakan terjadi menjadi kebutuhan operasional yang penting bagi rumah sakit.
+[291] Berbagai penelitian menunjukkan bahwa kinerja algoritma prediktif berbeda-beda sesuai karakteristik data dan konteks layanan. Pada peramalan kedatangan pasien instalasi gawat darurat dengan rekayasa fitur, XGBoost memberikan kinerja terbaik pada horizon 7 dan 45 hari di beberapa rumah sakit [3]. Pada prediksi volume pasien rawat jalan harian, XGBoost juga menghasilkan akurasi lebih tinggi daripada SARIMAX dan Random Forest [4], sedangkan pada data pusat kesehatan masyarakat di Indonesia, XGBoost mencapai akurasi 0,93 dibandingkan 0,69 untuk Random Forest [5]. Di sisi lain, penelitian tentang kunjungan pasien diabetes di sebuah pusat kesehatan masyarakat menunjukkan bahwa Gated Recurrent Unit (GRU), salah satu varian Recurrent Neural Network (RNN), menghasilkan galat lebih kecil daripada LSTM pada data yang relatif sedikit [6]. Perbedaan hasil tersebut mengindikasikan bahwa tidak ada satu algoritma yang selalu terbaik, sehingga perbandingan Random Forest, XGBoost, dan RNN pada data rumah sakit yang akan digunakan perlu dilakukan.
+[292] Meskipun demikian, studi yang ditelaah pada umumnya berfokus pada pengembangan dan evaluasi model, sedangkan penyajian hasil prediksi dalam dashboard yang memadukan tampilan deskriptif belum menjadi fokus utama. Rumah Sakit Maranatha membutuhkan sistem analitik yang tidak hanya menampilkan kondisi operasional saat ini, tetapi juga memperkirakan permintaan layanan dan kebutuhan tempat tidur pada periode berikutnya. Karena data operasional Rumah Sakit Maranatha belum tersedia pada tahap awal, pengembangan memanfaatkan dataset sekunder Hospital Beds Management dari Kaggle yang bersifat sintetis [6] sebagai data sementara untuk menguji alur analitik, kinerja model, dan tampilan dashboard. Penggunaan data sementara ini bertujuan memastikan rancangan sistem valid sebelum diterapkan pada data riil rumah sakit. Berdasarkan hal tersebut, penelitian ini mengembangkan dashboard analitik yang memadukan visualisasi deskriptif dan prediksi berbasis machine learning, serta membandingkan Random Forest, XGBoost, dan RNN untuk menentukan model yang paling sesuai.
+[294] Rumusan Masalah
+[295] Berdasarkan latar belakang yang telah diuraikan, terdapat tiga permasalahan yang diidentifikasi dari kebutuhan Rumah Sakit Maranatha akan sistem analitik yang bersifat deskriptif sekaligus prediktif. Rumusan masalah dalam Tugas Akhir ini adalah sebagai berikut:
+[296] Bagaimana merancang dan membangun dashboard analitik yang memadukan visualisasi deskriptif dan hasil prediksi untuk mendukung perencanaan operasional di Rumah Sakit Maranatha?
+[297] Bagaimana kinerja algoritma Random Forest, XGBoost, dan Recurrent Neural Network (RNN) dalam memprediksi permintaan pasien dan keterisian tempat tidur yang diukur dengan MAE, RMSE, MAPE, dan R2?
+[298] Algoritma manakah yang paling sesuai untuk kebutuhan peramalan tersebut berdasarkan perbandingan metrik evaluasi terhadap model pembanding sederhana?
+[300] Tujuan Pembahasan
+[301] Tujuan pembahasan Tugas Akhir ini disusun untuk menjawab setiap rumusan masalah di atas, yaitu sebagai berikut:
+[302] Merancang dan membangun dashboard analitik yang memadukan visualisasi deskriptif dan hasil prediksi untuk mendukung perencanaan operasional di Rumah Sakit Maranatha.
+[303] Mengimplementasikan dan mengukur kinerja algoritma Random Forest, XGBoost, dan Recurrent Neural Network (RNN) dalam memprediksi permintaan pasien dan keterisian tempat tidur menggunakan MAE, RMSE, MAPE, dan R2.
+[304] Menentukan algoritma yang paling sesuai untuk kebutuhan peramalan tersebut berdasarkan perbandingan metrik evaluasi ketiga algoritma terhadap model pembanding sederhana.
+[306] Ruang Lingkup
+[307] Agar penelitian tetap terarah, ruang lingkup Tugas Akhir ini dibatasi pada pengembangan dashboard analitik deskriptif dan prediktif untuk permintaan pasien serta kebutuhan tempat tidur menggunakan tiga algoritma machine learning. Pembatasan ini ditetapkan karena data pada tahap awal berupa dataset sementara dan karena penelitian difokuskan pada perbandingan model. Rincian pekerjaan yang dilakukan dan yang tidak dilakukan dijelaskan sebagai berikut.
+[308] Hal-hal yang termasuk dalam ruang lingkup pengerjaan adalah:
+[309] Metode dan algoritma. Prediksi dilakukan dengan tiga algoritma, yaitu Random Forest (RF), eXtreme Gradient Boosting (XGBoost), dan Recurrent Neural Network (RNN), dengan tebakan sederhana (nilai minggu sebelumnya) sebagai model pembanding.
+[310] Objek dan target prediksi. Objek analisis adalah empat layanan (ICU, emergency, general medicine, dan surgery) pada tingkat mingguan. Target prediksi adalah permintaan pasien per layanan, sedangkan estimasi keterisian tempat tidur diturunkan dari perbandingan hasil prediksi dengan jumlah tempat tidur tersedia.
+[311] Skema evaluasi. Data dibagi berdasarkan urutan waktu menjadi data latih, validasi, dan uji. Kinerja diukur dengan MAE, RMSE, MAPE, R2, dan seluruh model memakai pembagian data, praproses, serta jumlah iterasi yang sama.
+[312] Analisis deskriptif. Visualisasi mencakup pola historis permintaan, pasien diterima dan ditolak, tempat tidur tersedia, serta pengaruh kejadian khusus (event) pada data.
+[313] Luaran sistem. Luaran berupa dashboard interaktif yang dikembangkan dengan Python dan Streamlit/Flask serta menampilkan analisis deskriptif dan hasil prediksi dari model terbaik.
+[314] Hal-hal yang tidak termasuk dalam ruang lingkup pengerjaan adalah:
+[315] Prediksi kebutuhan dokter dan tenaga kesehatan lain, stok obat, risiko rawat inap ulang, dan analisis demografi pasien.
+[316] Analisis keuangan, pendapatan, dan klaim penjamin, karena dataset sementara tidak memuat data tersebut.
+[317] Integrasi dengan sistem informasi rumah sakit, pembaruan data secara real-time, dan optimasi hiperparameter secara ekstensif.
+[319] Sumber Data
+[320] Pada penelitian ini, pengumpulan data memanfaatkan dua jenis sumber data, yaitu data primer berupa kebutuhan pengguna untuk merancang dashboard serta data sekunder untuk pengembangan dan pengujian model. Pembedaan ini dilakukan karena data operasional Rumah Sakit Maranatha belum tersedia pada tahap awal penelitian.
+[321] Data primer. Data primer berupa informasi data rumah sakit dan kriteria tampilan dashboard dari pihak Rumah Sakit Maranatha. Data ini dikumpulkan melalui diskusi dan observasi terhadap contoh dashboard eksekutif yang menjadi acuan harapan pihak rumah sakit, kemudian dipakai untuk menentukan komponen visualisasi dan model prediksi yang dirancang.
+[322] Data sekunder. Data sekunder yang digunakan adalah dataset Hospital Beds Management yang diunduh dari repositori publik Kaggle dan bersifat sintetis [7]. Data utamanya berupa rekap mingguan empat layanan (ICU, emergency, general medicine, dan surgery) selama 52 minggu, yaitu 208 baris, dengan atribut minggu, bulan, layanan, jumlah tempat tidur tersedia, permintaan pasien, pasien diterima, pasien ditolak, kepuasan pasien, semangat kerja staf, dan kejadian khusus. Dataset ini juga dilengkapi data staf dan jadwal kehadiran staf, tetapi data tersebut tidak digunakan dalam pemodelan pada tahap ini.
+[324] Sistematika Penyajian
+[325] Sistematika penyajian laporan Tugas Akhir ini disusun secara terstruktur ke dalam beberapa bab dengan rincian pembahasan sebagai berikut:
+[326] BAB 1 Pendahuluan 
+[327] Bab ini memuat gambaran umum penelitian yang meliputi latar belakang permasalahan, rumusan masalah, tujuan pembahasan, ruang lingkup dan batasan masalah, sumber data yang digunakan, serta sistematika penyajian laporan.
+[328] BAB 2 Kajian Teori 
+[329] Bab ini memaparkan landasan teori dan literatur yang mendasari penelitian, meliputi konsep dasar dashboard, konsep machine learning, teori algoritma regresi yang digunakan (Random Forest, eXtreme Gradient Boosting/XGBoost, dan Recurrent Neural Network/RNN), metrik evaluasi kinerja model regresi, serta telaah terhadap penelitian-penelitian terdahulu yang relevan.
+[330] BAB 3 Analisis dan Rancangan Sistem 
+[331] Bab ini membahas tahapan analisis masalah dan identifikasi kebutuhan sistem, perancangan arsitektur sistem secara menyeluruh, deskripsi dataset penelitian, analisis data eksploratif (Exploratory Data Analysis / EDA), pra-pemrosesan data (data preprocessing), perancangan skenario eksperimen model regresi, serta skema evaluasi yang akan diterapkan untuk mengukur performa model.
+[332] BAB 4 Implementasi 
+[333] Bab ini menguraikan realisasi dan implementasi teknis dari rancangan yang telah dibuat pada Bab 3, mencakup proses penyiapan data, pelatihan (training) dan penyesuaian parameter model regresi (Random Forest, XGBoost, dan RNN), serta implementasi antarmuka/visualisasi pada sistem dashboard.
+[334] BAB 5 Pengujian 
+[335] Bab ini memaparkan hasil pengujian dan evaluasi performa dari masing-masing model regresi berdasarkan skenario dan metrik yang telah ditetapkan, perbandingan performa antaralgoritma, pembahasan mendalam terkait temuan eksperimen, serta evaluasi fungsionalitas sistem dashboard.
+[336] BAB 6 Kesimpulan dan Saran 
+[337] Bab ini memuat kesimpulan menyeluruh yang diperoleh dari hasil penelitian, perancangan, dan pengujian model serta sistem, beserta saran-saran konstruktif untuk perbaikan atau pengembangan penelitian lanjutan di masa mendatang.
+[338] .
+[340] KAJIAN TEORI
+[342] Dashboard
+[343] Dashboard merupakan sebuah tampilan elektronik yang umumnya menggabungkan berbagai bentuk visualisasi data untuk memungkinkan penggunanya mengakses dan berinteraksi dengan informasi pada topik-topik yang saling berkaitan secara bersamaan. [7]. Pada kondisi ideal, desain sebuah dasbor harus mampu mendukung pemahaman informasi secara cepat serta mengurangi beban kognitif penggunanya. Hal ini menjadi sangat penting terutama dalam lingkungan perawatan kesehatan yang memiliki tingkat tekanan tinggi, di mana keputusan yang sensitif terhadap waktu merupakan suatu hal yang krusial. Berbagai organisasi kesehatan memanfaatkan dasbor untuk keperluan pengawasan, manajemen, hingga upaya untuk meningkatkan kualitas perawatan pasien secara langsung  [7].
+[345] Machine Learning
+[346] Machine learning merupakan ilmu dalam bidang kecerdasan buatan (Artificial Intelligence) yang berfokus pada pengembangan algoritma komputasi untuk mengenali pola, mengekstrak struktur implisit, dan memprediksi luaran berdasarkan data historis tanpa perlu diprogram secara eksplisit [8], [9]. Dalam domain analisis kesehatan, machine learning bertindak sebagai fondasi pemodelan prediktif untuk memproses variabel medis, operasional, dan demografis yang kompleks secara otomatis. Oleh karena itu, machine learning menjadi alat utama dalam mentransformasi data mentah rekam medis menjadi wawasan kuantitatif yang bernilai tinggi bagi manajemen rumah sakit.
+[347] Berdasarkan skema pemelajaran dan ketersediaan label data, machine learning dikategorikan menjadi tiga paradigma utama, yaitu supervised learning, unsupervised learning, dan reinforcement learning [3], [10]. Pada supervised learning, algoritma dilatih menggunakan himpunan data berlabel yang terdiri atas pasangan masukan dan target yang presisi dengan tujuan meminimalkan selisih antara nilai prediksi dan nilai aktual. Sebaliknya, unsupervised learning bekerja pada data tanpa label untuk menemukan struktur tersembunyi, pengelompokan (clustering), atau reduksi dimensi. Sementara itu, reinforcement learning berfokus pada pemelajaran berbasis interaksi agen dengan lingkungan untuk memaksimalkan akumulasi imbalan (reward). Penelitian ini secara khusus menerapkan paradigma supervised learning untuk menyelesaikan permasalahan prediksi nilai kontinu pada data operasional rumah sakit.
+[349] Random Forest
+[350] Random Forest (RF) merupakan salah satu algoritma pemelajaran ansambel (ensemble learning) berbasis pohon keputusan (decision trees) yang dikembangkan oleh Leo Breiman pada tahun 2001 [8]. Algoritma ini mengombinasikan sekumpulan pohon keputusan individual yang dibangun secara independen untuk menyelesaikan tugas klasifikasi maupun regresi prediktif . Prinsip dasar Random Forest berakar pada konsep kebijaksanaan massa (wisdom of the crowd), di mana penggabungan prediksi dari banyak pohon keputusan yang beragam menghasilkan tingkat akurasi dan stabilitas yang jauh lebih tinggi dibandingkan prediksi dari satu pohon Tunggal [8] .
+[351] Mekanisme utama dalam pembentukan Random Forest melibatkan dua tingkatan proses acak (randomization), yaitu pada pengambilan sampel data dan pemilihan subset fitur [8]. Pertama, untuk setiap pohon keputusan ke-k, dibuat himpunan data latih baru (Training sample k) dari himpunan data utama (Training Set) melalui teknik bootstrap sampling, yaitu pengambilan sampel acak dengan pengembalian (sampling with replacement) [8]. Kedua, pada setiap simpul (node) dalam proses pembelahan pohon, algoritma tidak mengevaluasi seluruh variabel masukan yang ada, melainkan hanya memilih subset fitur acak berukuran F. Penggabungan teknik bootstrap aggregating (bagging) dan pemilihan fitur acak ini secara efektif mereduksi korelasi antar pohon (inter-tree correlation) tanpa mengorbankan kekuatan prediktif (strength) dari pohon individual, sehingga menghasilkan varians model yang sangat rendah
+[352] .
+[355] Gambar 2.1 Arsitektur model Random Forest [11] 
+[357] Arsitektur model Random Forest sebagaimana diilustrasikan pada Gambar 2.1 menunjukkan proses alir data dari data training masukan hingga estimasi akhir [3]. Sampel bootstrap membuat subset data yang bervariasi untuk melatih N pohon keputusan terpisah secara paralel. Pada setiap simpul pohon, algoritma memilih sebagian fitur secara acak guna mengurangi korelasi antar pohon dan meningkatkan variansi ensemble [3]. Evaluasi internal dilakukan menggunakan data out-of-bag (OOB) untuk mengukur tingkat kesalahan generalisasi tanpa memerlukan set validasi eksternal. Hasil prediksi dari seluruh pohon kemudian dirata-ratakan untuk menghasilkan luaran peramalan yang konsisten dan akurat [3].
+[359] eXtreme Gradient Boosting (XGBoost)
+[360] eXtreme Gradient Boosting atau XGBoost adalah algoritma ensemble learning tingkat lanjut yang mengimplementasikan arsitektur Gradient Boosted Decision Trees (GBDT) yang sangat dioptimalkan untuk efisiensi komputasi dan performa prediksi [4], [3]. Bertolak belakang dengan pendekatan paralel pada Random Forest, kerangka kerja boosting pada XGBoost beroperasi secara sekuensial (berurutan). Dalam mekanisme ini, setiap pohon keputusan baru tidak dibangun secara mandiri, melainkan dirancang secara spesifik untuk meminimalkan fungsi kerugian (loss function) dan mengoreksi nilai residu atau galat (tingkat kesalahan) yang dihasilkan oleh agregasi pohon-pohon sebelumnya [12].
+[362] Secara matematis, XGBoost memanfaatkan aproksimasi deret Taylor orde kedua untuk mempercepat optimasi fungsi kerugian, serta mengintegrasikan suku penalti regularisasi (L1/Lasso dan L2/Ridge) secara inheren pada pembentukan daun (leaf) untuk mengendalikan kompleksitas model dan menghindari overfitting [3], [12]. Fitur unggulan lain dari XGBoost adalah kemampuannya dalam mengeksekusi komputasi paralel pada level pencarian percabangan (node split), pemangkasan pohon adaptif (tree pruning), serta algoritma bawaan yang peka terhadap persebaran data kosong (sparsity-aware split finding), yang menjadikannya sangat andal untuk meramalkan lonjakan fluktuatif pada metrik fasilitas medis [3], [4].
+[364] Gambar 2.2 Arsitektur model eXtreme Gradient Boosting [13] 
+[366] Recurrent Neural Network (RNN)
+[367] Recurrent Neural Network (RNN) atau yang dalam beberapa literatur juga merujuk pada Recursive Neural Network merupakan salah satu variasi arsitektur jaringan saraf tiruan (Artificial Neural Network) yang dirancang khusus untuk memproses data berbentuk sekuensial atau deret waktu [14] . Penamaan "berulang" atau recurrent pada model ini berasal dari mekanisme kerjanya di mana model tersebut beroperasi sebagai sistem yang berulang; data keluaran (output) dari suatu tahap waktu (langkah sebelumnya) digunakan kembali sebagai data masukan (input) untuk memproses prediksi pada tahap atau langkah waktu berikutnya. Mekanisme perputaran informasi ini membuat RNN seolah-olah memiliki "memori" internal yang mampu mengingat informasi dari masa lalu untuk diintegrasikan dengan data saat ini [14] .   
+[368] Dalam penerapannya untuk masalah forecasting, salah satu bentuk spesifik dari jaringan saraf tiruan berulang yang terbukti superior adalah model Nonlinear Autoregressive dengan variabel eksogen (NARX) [14] . Berdasarkan teori NARX di dalam payung RNN ini, nilai prediksi pada waktu ke-t diasumsikan bergantung tidak hanya pada nilai historis atau rekaman masa lalu dari variabel itu sendiri (dengan rentang waktu mundur atau delay tertentu), melainkan juga ikut dipengaruhi oleh nilai-nilai dari variabel pendukung eksternal (eksogen) pada rentang waktu tersebut.
+[371] Gambar 2.3 Arsitektur model Recurrent Neural Network [15] 
+[373] Secara struktural, arsitektur penyusun RNN terdiri dari lapisan masukan (input layer), lapisan tersembunyi (hidden layer), dan lapisan keluaran (output layer), sebagaimana yang terlihat pada gambar arsitektur yang telah dilampirkan. Ciri khas utama dan terpenting dari arsitektur ini adalah keberadaan koneksi melingkar (looping) pada unit di lapisan tersembunyinya. Apabila siklus ini dibentangkan atau diurai berdasarkan dimensi waktu (unfold), proses matematisnya akan terlihat lebih jelas: unit tersembunyi (hidden state) pada waktu ke- tidak hanya menerima komputasi dari variabel masukan pada saat itu, tetapi juga menerima informasi berbobot yang diteruskan dari status unit tersembunyi di langkah waktu sebelumnya, yakni pada waktu ke-. 
+[374] Metrik Evaluasi Kinerja Model Regresi
+[375] Dalam mengukur keandalan dan tingkat akurasi dari sebuah model peramalan machine learning, diperlukan penggunaan metrik evaluasi yang tepat. Pendekatan metrik ini berfungsi untuk mengevaluasi tingkat deviasi atau jarak kesalahan yang dihasilkan antara nilai prediksi dari model dengan nilai aktual di lapangan secara kuantitatif. Sejumlah studi literatur dalam analitik peramalan fasilitas kesehatan merekomendasikan penggunaan beberapa metrik standar berikut:
+[376] Mean Absolute Error (MAE)
+[377] Mean Absolute Error (MAE) merupakan metrik statistik dasar yang mengukur rata-rata dari selisih absolut antara nilai yang diramalkan oleh model dengan nilai pengamatan yang sebenarnya. Metrik ini sangat intuitif karena menghasilkan representasi kesalahan dalam unit atau satuan skala yang sama dengan data aslinya (misalnya, merepresentasikan penyimpangan kesalahan rata-rata dalam hitungan jumlah tempat tidur atau pasien) [2], [3], [4]. Persamaan MAE didefinisikan sebagai berikut:
+[381] (1)
+[384] di mana  adalah jumlah pengamatan, merupakan nilai aktual observasi , dan  adalah nilai hasil prediksi dari model. Secara fungsional, nilai MAE selalu bernilai non-negatif, dan semakin kecil (mendekati angka nol) nilainya, maka model tersebut dianggap semakin akurat. Jika dibandingkan dengan metrik RMSE, MAE dinilai lebih tangguh (kurang sensitif) dalam menghadapi data pencilan (outliers) karena metode ini tidak melibatkan proses pengkuadratan pada perhitungan selisihnya. Karena kemampuannya yang stabil dalam memberikan gambaran kualitas prediksi secara menyeluruh, beberapa pendekatan optimasi parameter hyperparameter sering memprioritaskan metrik ini dalam algoritma mereka.
+[386] Mean Absolute Percentage Error (MAPE)
+[387] Mean Absolute Percentage Error (MAPE) adalah metrik evaluasi yang sangat sering digunakan dan direkomendasikan karena merepresentasikan besaran ralat dalam bentuk nilai persentase relatif. Kalkulasi MAPE diperoleh dengan cara menghitung rata-rata deviasi absolut dari perbandingan antara selisih nilai prediksi terhadap nilai pengamatan yang sesungguhnya. Secara matematis, formula MAPE diekspresikan sebagai:
+[391] (2)
+[393] Keunggulan utama dari MAPE adalah sifatnya yang tidak terikat oleh satuan pengukuran data atau tidak bergantung pada skala (scale-independent). Sifat ini menjadikannya sangat ideal untuk komparasi lintas silang kinerja berbagai model atau untuk membandingkan peramalan antara kumpulan himpunan data (datasets) dari institusi rumah sakit yang memiliki rentang volume harian yang berbeda secara signifikan. Sama seperti kaidah MAE, persentase nilai MAPE yang lebih rendah mengindikasikan tingkat keakuratan sistem prediksi yang lebih superior [3], [12] .
+[395] Root Mean Square Error (RMSE)
+[396] Root Mean Square Error (RMSE) adalah metrik yang difungsikan untuk mengukur rata-rata variabilitas kesalahan dengan jalan menghitung akar kuadrat dari rata-rata kuadrat selisih antara nilai prediksi dengan nilai aktual. Persamaan matematis untuk perhitungan metrik ini diturunkan dari rumus regresi standar (Mean Squared Error/MSE) yaitu:
+[401] (3)
+[403] Fungsi kuadrat di dalam rumus menyebabkan metrik RMSE akan memberikan hukuman atau pembobotan yang jauh lebih berat secara asimetris pada kesalahan deviasi yang berukuran besar. Oleh karena itu, sensitivitas model ini terhadap anomali pencilan atau observasi kesalahan tunggal yang ekstrem akan meningkat tajam. Meskipun demikian, hal tersebut sangat berguna dalam skenario medis tertentu, karena kesalahan prediksi yang terlampau jauh (meskipun jarang terjadi) dapat diidentifikasi, sehingga RS terhindar dari perencanaan kapasitas prediksi yang meleset terlalu jauh. Seperti halnya MAPE, RMSE juga sering dimanfaatkan sebagai acuan fungsi pencarian konfigurasi otomatis (grid-search optimization) dalam pemodelan ansambel.
+[405] R-Squared ( / Coefficient of Determination)
+[406] Nilai R2 yang juga lazim dikenal sebagai Koefisien Determinasi, adalah sebuah metrik statistik yang digunakan untuk menakar sejauh mana proporsi varians pada variabel terikat (seperti fluktuasi jumlah pasien harian) dapat dijelaskan atau direpresentasikan secara tepat oleh kombinasi fitur prediktor independen dalam model. Persamaan matematisnya yaitu:
+[410] (4)
+[412] Rentang nilai evaluasi ini berkisar mulai dari angka 0 hingga batas maksimum 1. Apabila nilai koefisien yang dihasilkan semakin mendekati angka 1, hal ini menunjukkan probabilitas bahwa sistem model prediktif bekerja (fit) sangat akurat dan presisi dengan data yang diobservasi. Sebaliknya, jika menghasilkan persentase R2 di bawah angka 0, artinya kinerja kerangka sistem peramalan lebih buruk dibandingkan sekadar menebak dengan model pengukuran patokan yang bersifat naif (benchmark baseline).    
+[414] Penelitian Sebelumnya
+[415] Perkembangan analitik data dalam beberapa tahun terakhir telah mendorong transisi pendekatan peramalan di sektor kesehatan, dari yang sebelumnya sangat bergantung pada model statistik deret waktu konvensional menuju pemanfaatan algoritma Machine Learning dan Artificial Intelligence [3], [4], [14]. Berbagai penelitian terdahulu membuktikan bahwa pendekatan machine learning mampu memodelkan hubungan non-linear yang kompleks, menangani variabilitas data yang tinggi, serta memberikan akurasi prediksi yang lebih presisi untuk mendukung efisiensi operasional rumah sakit [10], [16] .
+[416] Dalam konteks peramalan kedatangan dan volume kunjungan pasien, Porto dan Fogliatto melakukan evaluasi komparatif terhadap enam algoritma machine learning pada 11 Instalasi Gawat Darurat (IGD) di tiga negara [3]. Penelitian tersebut membuktikan bahwa algoritma eXtreme Gradient Boosting (XGBoost) memberikan performa paling unggul secara konsisten dengan nilai Mean Absolute Percentage Error (MAPE) berkisar antara 5,03% hingga 14,1%, mengungguli algoritma Random Forest, LightGBM, dan Support Vector Machine. Keberhasilan pemodelan ini didukung oleh penerapan teknik feature engineering berbasis penanda temporal dan kalender yang terbukti memiliki daya prediktif lebih kuat dibandingkan variabel meteorologi [3].
+[417] Sejalan dengan temuan tersebut, Zhou dkk. memanfaatkan algoritma XGBoost untuk memprediksi volume pasien rawat jalan harian menggunakan data operasional rumah sakit selama sepuluh tahun [4]. Pemodelan XGBoost mengintegrasikan variabel ketersediaan dokter spesialis, indikator kalender, serta kualitas udara dan suhu rata-rata [4]. Hasil pengujian menunjukkan bahwa XGBoost menghasilkan akurasi prediksi tertinggi dengan koefisien determinasi (R2 = 0,90), MAE sebesar 578,90, dan MAPE sebesar 12,19%, secara signifikan mengungguli algoritma Random Forest (R2 = 0,77). 
+[418] Pemanfaatan machine learning untuk mengantisipasi alur pasien di tingkat pelayanan kesehatan primer juga dikaji oleh Purwati dkk. pada kasus kunjungan pasien rawat jalan Puskesmas [5]. Penelitian ini mengkomparasikan performa algoritma Random Forest dan XGBoost berbasis enam atribut demografis dan klinis. Hasil eksperimen membuktikan keunggulan mutlak XGBoost dengan capaian akurasi, precision, recall, dan F1-score yang seimbang sebesar 0,93 (93%), sedangkan algoritma Random Forest hanya memperoleh nilai akurasi sebesar 0,69 (69%) [5] . 
+[419] Untuk peramalan jangka panjang, Susnjak dan Maddigan mengembangkan model ansambel berbasis explainable machine learning (XAI) menggunakan data sepuluh tahun dari dua klinik perawatan darurat [9]. Penelitian tersebut memadukan algoritma gradient boosting, Random Forest, dan Prophet ke dalam arsitektur Voting Ensemble untuk memprediksi kedatangan pasien hingga 90 hari (satu kuartal) ke depan [9] . Pendekatan ansambel ini berhasil meningkatkan akurasi prediksi sebesar 16% hingga 30% dibandingkan metode penaksiran internal rumah sakit, serta terbukti dinamis beradaptasi terhadap anomali volatilitas data selama masa pandemi COVID-19. 
+[420] Di samping prediksi volume pasien, pemodelan machine learning telah diterapkan secara luas untuk memprediksi kebutuhan tempat tidur dan tingkat keterisian bangsal (bed occupancy rate)  [14]. Kutafina dkk. mengaplikasikan arsitektur Recurrent Neural Network (RNN) jenis Nonlinear Autoregressive Model with Exogenous Inputs (NARX) untuk memprediksi keterisian tempat tidur rumah sakit jangka menengah (horizon 60 hari) [14] . Model NARX dilatih menggunakan histori admisi satu tahun dan variabel eksogen kalender libur nasional. Evaluasi pada mode closed-loop menghasilkan rata-rata MAPE sebesar 6,24% (MAE = 12,51 tempat tidur), membuktikan bahwa arsitektur RNN mampu mempelajari sekuens temporal jangka panjang secara akurat tanpa memerlukan data rekam medis pribadi pasien.
+[425] ANALISIS DAN RANCANGAN SISTEM
+[427] Analisis Masalah dan Kebutuhan 
+[428] Berdasarkan kebutuhan manajerial Rumah Sakit Maranatha, sistem ini dirancang sebagai dasbor analitik terintegrasi yang memadukan pelaporan deskriptif eksekutif dengan fitur prediktif yang mampu mentransformasikan data operasional Rumah Sakit Maranatha menjadi informasi strategis bagi pihak manajemen tingkat eksekutif. 
+[429] Pengembangan sistem ini didorong oleh ketersediaan data historis operasional rumah sakit, yang tidak hanya berpotensi untuk divisualisasikan kinerjanya secara retrospektif, tetapi juga dapat dimodelkan secara matematis untuk mengenali pola kunjungan di masa depan. Oleh karena itu, arsitektur perangkat lunak yang diusulkan mencakup dua pilar fungsional utama: sebuah dasbor eksekutif untuk pemantauan metrik secara deskriptif, dan sebuah fitur peramalan berbasis machine learning untuk memprediksi kunjungan pasien dan kesiapan tempat tidur bagi pasien di masa mendatang. 
+[431] Kebutuhan Dashboard Analitik Deskriptif
+[432] Pilar pertama dari sistem ini adalah antarmuka dasbor analitik yang dirancang khusus untuk memenuhi kebutuhan pemantauan manajerial. Berdasarkan identifikasi rancangan tata letak operasional yang dibutuhkan, sistem harus mampu menyediakan informasi rekapitulasi kapasitas rumah sakit secara terintegrasi. Kebutuhan fungsional ini mencakup pelacakan jumlah ketersediaan fasilitas fisik di berbagai instalasi, seperti ketersediaan ranjang umum, ruang operasi (OK), poliklinik, dan ranjang gawat darurat (IGD). Lebih rincinya, sistem diwajibkan untuk mampu menghitung dan menampilkan tingkat keterisian tempat tidur atau Bed Occupancy Rate (BOR)  hingga fasilitas penanganan intensif serta ruang isolasi (ICU, NICU, PICU). 
+[433] Selain itu, kebutuhan lainnya adalah untuk memvisualisasikan tren perbandingan pencapaian target volume pasien, baik pada lingkup layanan rawat inap (inpatient) maupun rawat jalan (outpatient). Kebutuhan analitik deskriptif lainnya adalah sistem juga perlu menyediakan metrik rasio konversi rujukan pasien antardepartemen, seperti persentase pasien IGD atau pasien rawat jalan yang pada akhirnya beralih status menjadi pasien rawat inap. Melalui perancangan visualisasi data yang lugas, sistem ini ditargetkan mampu memfasilitasi manajemen dalam mengidentifikasi hambatan alur layanan dengan lebih cepat, memperbaiki jalur komunikasi antar-peran, dan memperkuat basis pengambilan keputusan administratif.   
+[435] Fitur Prediktif 
+[436] Pada saat ini, pendekatan untuk menjawab permasalahan dari pihak manajerial baru mencakup dasbor analitik data saja, pendekatan ini secara mandiri belum cukup kuat untuk memfasilitasi strategi manajemen dalam mengantisipasi dinamika permintaan layanan ke depannya. Guna menjembatani kesenjangan fungsional tersebut serta memaksimalkan nilai tambah dari data historis rumah sakit yang tersedia, sistem dianalisis membutuhkan integrasi dengan sistem pendukung keputusan (Decision Support System) yang bersifat proaktif. Dengan demikian, fitur peramalan diusulkan sebagai komponen pelengkap cerdas yang bertugas memproyeksikan fluktuasi kedatangan pasien dan ketersediaan tempat tidur rumah sakit sebelum lonjakan kebutuhan sumber daya tersebut benar-benar terjadi di lapangan.   
+[437] Fungsionalitas utama dari fitur  prediksi ini adalah mengestimasi permintaan tempat tidur rawat inap serta volume kunjungan pasien pada rentang minggu mendatang. Analisis kebutuhan data untuk melatih modul machine learning ini bertumpu sepenuhnya pada data terkait pengunjung di rumah sakit,. Pada tahap pemodelan komputasi, pengembangan analitik sistem ini mensyaratkan mekanisme eksperimentasi komparatif. Mengingat bahwa tidak ada satu pun pendekatan analitik yang selalu unggul dalam setiap skenario data medis, arsitektur sistem harus menguji kinerja beberapa arsitektur machine learning tingkat lanjut, yang meliputi algoritma Random Forest, eXtreme Gradient Boosting (XGBoost), dan algoritma jaringan saraf tiruan Recurrent Neural Network (RNN). 
+[438] .   
+[440] Rancangan Arsitektur Sistem
+[441] Pengembangan sistem analitik dan prediktif pada penelitian ini tidak hanya berfokus pada hasil akhir, tetapi juga pada bagaimana informasi diproses secara sistematis. Oleh karena itu, arsitektur sistem ini harus mampu menguraikan mekanisme aliran data mulai dari format mentahnya hingga tertransformasi menjadi sebuah visualisasi yang interaktif. Bagian ini akan menjelaskan dua pilar utama dalam operasional sistem, yaitu proses ekstraksi dan pemodelan data di belakang layar (backend), serta bagaimana luaran komputasi tersebut disajikan kepada pengguna manajerial melalui antarmuka dasbor di garis depan (frontend).
+[443] Tahap Persiapan Data sampai Pemodelan Machine Learning
+[444] Proses diawali dengan ekstrasi dan pengolahan sekumpulan data historis yang akan dijadikan sebagai basis bagi algoritma kecerdasan buatan. Seperti yang diilustrasikan pada Gambar 3.1, tahapan ini bermula dari pengumpulan dataset operasional rumah sakit yang masih berformat mentah. Selanjutnya data awal tersebut diproses melalui tahapan analisis data eksploratif dan pra-pemrosesan untuk membersihkan data, menangani nilai yang hilang, pengubahan tipe data, dan lainnya. Melalui tahapan pembersihan ini, sistem memastikan bahwa matriks data yang akan diumpankan ke dalam model komputasi memiliki tingkat integritas dan kualitas yang tinggi.
+[446] Gambar 3.1 Flowchart Pemrosesan Data dan Pelatihan Model
+[448] Setelah data terekstraksi dan bersih, data kemudian dilatih secara paralel menggunakan tiga algoritma regresi yang berbeda, yaitu Random Forest, XGBoost, dan Recurrent Neural Network (RNN). Dalam proses pelatihannya, luaran akan dievaluasi kinerjanya menggunakan 4 metrik (MAE, MAPE, RMSE, dan R2) guna memverifikasi bagaimana hasil dari pelatihannya, apabila masih kurang sesuai dengan yang diharapkan  dilakukan hyperparameter tuning untuk mencari konfigurasi matematis yang paling optimal bagi masing-masing model. Proses iterasi komputasi ini pada akhirnya akan berhenti apabila hasil pelatihan  data luaran sudah sesuai harapan. Tahap akhir dari arsitektur backend ini adalah proses evaluasi terakhir dan penyimpanan luaran data. Seluruh luaran data komputasi ini selanjutnya disimpan ke dalam basis data aplikasi terintegrasi agar siap dirender oleh antarmuka sistem.
+[450] Tahap Integrasi dan Pengembangan Dasbor
+[451] Proses visualisasi pada dasbor  berawal dari ekstraksi informasi dari dataset operasional yang sebelumnya telah melalui tahapan pra-pemrosesan ( preprocessing). Berdasarkan alur sistem Gambar 3.2, data yang telah terstruktur secara rapi tersebut didistribusikan ke dalam dua jalur pemrosesan yang berjalan secara beriringan. Jalur pertama bertugas untuk melakukan pengolahan data mentah secara langsung guna membentuk grafik-grafik analitik yang bersifat deskriptif.
+[454] Gambar 3.2 Flowchart Visualisasi Luaran Data Pada Dasbor
+[457] Jalur pemrosesan kedua bertanggung jawab atas eksekusi fitur analitik prediktif yang berorientasi ke masa depan. Pada jalur ini, sistem menerima dan menampung input variabel fitur-fitur baru (seperti variabel waktu maupun indikator operasional terkini), yang kemudian diteruskan ke dalam tahapan pemuatan dan inferensi (inference) model Machine Learning yang telah dilatih. Setelah model ML tersebut menghitung estimasi jumlah kunjungan atau ketersediaan fasilitas, luaran prediksi tersebut akan dipadukan dengan hasil olahan grafik analitik dari jalur pertama. 
+[458] Seluruh informasi yang telah dikomputasi ini kemudian digabungkan ke dalam satu tahap akhir, yakni implementasi visualisasi data secara terpadu di dalam antarmuka dasbor. Melalui integrasi ini, pengguna pada akhirnya dapat meninjau wawasan evaluasi masa lalu dan prediksi masa depan di dalam satu layar monitoring yang sama.
+[460] Dataset Penelitian
+[461] Penelitian ini memanfaatkan dataset operasional sekunder yang bersifat sintesis bersumber dari Kaggle yaitu Hospital Beds Management [6]. Dataset ini berisi 4 berkas CSV terpisah yang secara spesifik merekam informasi kunjungan layanan klinis, data kunjungan pasien, tenaga medis, dan penjadwalan tenaga medis dari sebuah rumah sakit. Data operasional historis ini direkam dalam granularitas pengukuran mingguan. Keempat berkas tersebut digunakan untuk data dasar pada dasbor analitik dan untuk data pelatihan model prediksi hanya menggunakan berkas services weekly [6] .
+[462] Tabel 3.1 Cuplikan Data pada CSV services_weekly 
+[463] week
+[464] month
+[465] service
+[466] available_beds
+[467] patients_request
+[468] patients_admitted
+[469] patients_refused
+[470] patient_satisfaction
+[471] staff_morale
+[472] event
+[473] 1
+[474] 1
+[475] emergency
+[476] 32
+[477] 76
+[478] 32
+[479] 44
+[480] 67
+[481] 70
+[482] none
+[483] 1
+[484] 1
+[485] surgery
+[486] 45
+[487] 130
+[488] 45
+[489] 85
+[490] 83
+[491] 78
+[492] flu
+[493] 1
+[494] 1
+[495] general_medicine
+[496] 37
+[497] 201
+[498] 37
+[499] 164
+[500] 97
+[501] 43
+[502] flu
+[503] 1
+[504] 1
+[505] ICU
+[506] 22
+[507] 31
+[508] 22
+[509] 9
+[510] 84
+[511] 91
+[512] flu
+[513] 2
+[514] 1
+[515] emergency
+[516] 28
+[517] 169
+[518] 28
+[519] 141
+[520] 75
+[521] 64
+[522] none
+[524] Data pada Tabel 3.1 merupakan 5 data teratas pada dataset yang sebenarnya memuat 208 baris observasi mingguan, merepresentasikan aktivitas selama 52 minggu (1 tahun kalender) yang didokumentasikan lintas empat unit layanan klinis, yaitu Unit Gawat Darurat, Bedah, Penyakit Dalam, dan Unit Perawatan Intensif. Struktur dataset services_weekly adalah sebagai berikut:
+[525] Tabel 3.2 Struktur Dataset Services Weekly
+[526] Kolom
+[527] Tipe Data
+[528] Keterangan
+[529] week
+[530] integer
+[531] Angka yang merupakan representasi dari urutan minggu tiap bulan
+[532] month
+[533] integer
+[534] Angka yang merupakan representasi dari uruan bulan dalam satu tahun
+[535] service
+[536] string
+[537] Layanan yang tersedia (4 layanan)
+[538] available_beds
+[539] integer
+[540] Jumlah tempat tidur yang tersedia
+[541] patients_request
+[542] integer
+[543] Jumlah permintaan pasien
+[544] patients_admitted
+[545] integer
+[546] Jumlah permintaan pasien yang disetujui
+[547] patients_refused
+[548] integer
+[549] Jumlah permintaan pasien yang ditolak
+[550] patients_satisfaction
+[551] integer
+[552] Angka yang merupakan representasi dari kepuasan pasien terhadap pelayanan rumah sakit
+[553] staff_morale
+[554] integer
+[555] Skor semangat kerja staf
+[556] event
+[557] string
+[558] Kejadian khusus pada minggu tsb (kemungkinan: hari libur, wabah, dll.)
+[560] Analisis Data Eksploratif
+[561] Tahap analisis data diawali dengan audit integritas dataset operasional rumah sakit mingguan (services weekly) untuk memastikan kelayakan data sebelum dilatih ke algoritma prediktif. Pemeriksaan struktur data membuktikan bahwa dataset memiliki integritas 100% tanpa adanya nilai kosong (missing values) maupun baris duplikat di seluruh variabel pengamatan. Pengujian sebaran data melalui statistik deskriptif dan visualisasi boxplot menunjukkan variabilitas volume permintaan pasien yang sangat lebar, dengan rata-rata sebesar 64,87 pasien per minggu, median 49,0, serta rentang dari 5 hingga 388 pasien per minggu. Rentang dinamis yang besar ini mengonfirmasi perlunya tahapan normalisasi data terstandarisasi (StandardScaler) pada pra-pemrosesan agar model tidak terdistorsi oleh perbedaan skala antar variabel. 
+[562] Analisis makro operasional dan unit layanan (unit-wise analysis) mengungkap adanya ketimpangan beban kerja yang drastis antar empat unit layanan utama (Emergency, General Medicine, Surgery, dan ICU). Unit Emergency dan General Medicine memikul beban kedatangan tertinggi, dengan tingkat keterisian tempat tidur (Bed Occupancy Rate / BOR) yang mendekati kapasitas maksimal (97% hingga 100%), yang berdampak langsung pada tingginya angka penolakan pasien (refusal rate mencapai 80,87% di IGD).
+[564] Gambar 3.3 Grafik Batang Total Permintaan Pasien Per Layanannya
+[566] Gambar 3.5 menunjukkan dinamika temporal yang diuji dengan memetakan tren deret waktu mingguan (minggu 1 hingga 52) serta perbandingan langsung antara volume permintaan pasien terhadap kapasitas fisik tempat tidur yang tersedia (available beds). Analisis kesiapan kapasitas ini membuktikan terjadinya krisis kekurangan tempat tidur (bed shortage) yang bersifat kronis, di mana unit Emergency mengalami defisit tempat tidur sepanjang 52 minggu penuh (100%), disusul General Medicine sebesar 82,7% minggu, Surgery 55,8% minggu, dan ICU 46,2% minggu.. 
+[568] Gambar 3.4 Grafik Garis Permintaan Pasien Mingguan Per Unit Layanan
+[571] Gambar 3.5 Grafik Garis Analisis Perbandingan Permintaan Pasien dan Ketersediaan Tempat Tidur
+[573] Untuk menentukan struktur masukan model sekuensial, analisis autokorelasi dilakukan dengan menguji korelasi antar-lag dari  hingga . Hasil matriks autokorelasi pada Gambar 3.6 memperlihatkan bahwa hubungan temporal antar-minggu memiliki nilai korelasi positif yang kuat dan stabil pada lag-1 hingga lag-4, sebelum mengalami penurunan tajam pada lag-5 ke atas. Temuan ini menjadi dasar justifikasi ilmiah dalam menentukan parameter jendela waktu geser (sliding window) sebesar  minggu pada tahap pra-pemrosesan.
+[575] Gambar 3.6 Matriks Autokorelasi Permintaan Pasien Per Layanan
+[577] Pra-pemrosesan Data
+[578] Tahap pra-pemrosesan data bertujuan mentransformasi dataset mentah hasil agregasi operasional rumah sakit menjadi format terstruktur yang siap dilatihkan ke algoritma machine learning. Berdasarkan temuan autokorelasi pada tahap EDA, data deret waktu mingguan dikonstruksi menggunakan teknik jendela geser (sliding window) dengan panjang riwayat  minggu ( hingga ) untuk memprediksi volume kedatangan pasien pada minggu target ke-. Proses ini menghasilkan representasi tensor fitur sekuensial () berdimensi tiga (Jumlah Sampel  Panjang Jendela  Jumlah Fitur Sekuensial), yang memuat dinamika tiga variabel kunci: jumlah permintaan pasien, pasien yang berhasil dirawat (patients_admitted), dan ketersediaan tempat tidur (available_beds).
+[579] Selain menangkap pola dinamis sekuensial, sistem merekayasa fitur statis () yang merepresentasikan karakteristik dasar unit operasional pada minggu target . Fitur statis ini mengintegrasikan kapasitas fisik tempat tidur yang tersedia (available_beds_t) serta transformasi variabel kategori unit layanan (service) melalui teknik one-hot encoding (dummy variables). Penyertaan fitur statis ini krusial agar model mampu membedakan profil operasional masing-masing unit layanan, seperti unit Emergency yang berkapasitas besar dan berfluktuasi tinggi dibandingkan unit ICU yang berkapasitas terbatas dan stabil, sehingga inferensi yang dihasilkan tetap peka terhadap batas daya tampung spesifik setiap departemen.
+[580] Untuk menjamin validitas evaluasi model peramalan deret waktu dan mencegah kebocoran informasi masa depan (data leakage), partisi data dilakukan secara kronologis murni (chronological split) tanpa pengacakan (shuffling). Dataset keseluruhan yang mencakup 52 minggu dibagi menjadi tiga segmen independen: Train Set dialokasikan untuk minggu target  (124 sampel) sebagai data latih pembelajaran bobot model; Validation Set ditetapkan untuk rentang minggu 36 hingga 41 (24 sampel) untuk keperluan hyperparameter tuning dan pemantauan kriteria penghentian dini (early stopping); serta Test Set pada minggu 42 hingga 52 (44 sampel) yang disimulasikan sebagai data masa depan yang belum pernah dilihat model untuk evaluasi performa final.
+[581] Tahap akhir pra-pemrosesan adalah standarisasi data (StandardScaler) dan penjaminan integritas data (data integrity audit). Penskalaan dihitung dengan mengurangkan nilai rata-rata () dan membaginya dengan standar deviasi () yang diekstraksi secara ketat hanya dari Train Set, kemudian statistik tersebut digunakan untuk mentransformasi matriks data latih, validasi, dan uji. Pendekatan ini memastikan model tidak mengalami distorsi akibat disparitas rentang nilai antar fitur, sekaligus mencegah look-ahead bias. Seluruh matriks data akhir kemudian dikompresi ke dalam berkas dataset.npz dan diverifikasi menggunakan fungsi cryptographic hashing (SHA-256) yang tercatat pada split_info.json, guna memastikan bahwa seluruh algoritma pembanding dilatih dan diuji menggunakan basis data yang identik secara objektif dan dapat direplikasi (reproducible).
+[583] Perancangan Skenario Model Regresi
+[584] Perancangan model dalam penelitian ini menerapkan strategi eksperimen berjenjang yang dimulai dari pembentukan model acuan dan model pembelajaran mesin berkonfigurasi konservatif, lalu dilanjutkan dengan optimasi parameter secara sistematis pada tahapan run berikutnya. Tujuan dari skema ini adalah memetakan titik awal performa dasar (baseline profile) sebelum model dimodifikasi, sehingga setiap perbaikan atau penurunan akurasi pada iterasi berikutnya dapat diidentifikasi penyebabnya secara ilmiah dan dianalisis berdasarkan perubahan satu faktor parameter (one factor at a time).
+[585] Pada skenario awal (Run 01), empat model dibangun dengan parameter yang sengaja dibatasi agar selaras dengan skala data latih yang ringkas (124 sampel mingguan). Tabel 3.3 merangkum konfigurasi parameter serta luaran evaluasi awal yang diperoleh pada Run 01:
+[586] Tabel 3.3 Rancangan Konfigurasi Parameter Skenario Awal (Run 01)
+[587] Model
+[588] Parameter
+[590] Kapasitas Iterasi (n_estimators / epochs)
+[591] Kompleksitas Struktur (max_depth / units)
+[592]  learning
+[593] _rate
+[594] min_samples_leaf
+[595] sub_sample
+[596] dense
+[597] n_jobs
+[598]  Baseline
+[600] Proyeksi Lag-1: 
+[601] -
+[602] -
+[603] -
+[604] -
+[605] 1
+[606] Random Forest
+[607] 30
+[608] 3
+[609] -
+[610] 1
+[611] -
+[612] -
+[613] 1
+[614] XGBoost
+[615] 30
+[616] 3
+[617] 0.1
+[618] -
+[619] 0.8
+[620] -
+[621] 1
+[622] RNN (GRU)
+[623] 30
+[624] 16
+[625] 0.1
+[626] -
+[627] -
+[628] 16
+[629] 1
+[631] Tabel 3.3 menyajikan rancangan konfigurasi parameter pada skenario awal (Run 01) yang mencakup model acuan Baseline serta tiga algoritma pembelajaran mesin (Random Forest, XGBoost, dan RNN GRU). Untuk memastikan perbandingan berjalan secara adil, batas kapasitas iterasi pelatihan disetarakan pada angka 30 siklus belajar, yaitu berupa 30 pohon keputusan (n_estimators = 30) pada model ensemble dan 30 putaran pembacaan data (epochs = 30) pada model RNN. Selain itu, alokasi thread komputasi dikunci seragam pada nilai n_jobs = 1 di seluruh model untuk memastikan bahwa beban komputasi perangkat keras berjalan dalam kondisi lingkungan yang identik. Batasan konservatif sebanyak 30 iterasi ini dipilih secara sengaja guna menyesuaikan dengan ukuran data latih yang ringkas (124 sampel mingguan).
+[632] Pada kelompok model berbasis pohon keputusan, kapasitas kompleksitas struktur dikendalikan melalui pembatasan kedalaman percabangan maksimal tiga tingkat (max_depth = 3). Pada model Random Forest, konfigurasi ini dipadukan dengan parameter min_samples_leaf = 1 untuk memberikan sensitivitas awal bagi simpul daun dalam memetakan data, tanpa memerlukan parameter learning rate karena cara kerja bagging yang membangun pohon secara paralel dan merata-ratakan tebakan secara mandiri. Sebaliknya, pada XGBoost yang bekerja secara sekuensial (boosting), kedalaman max_depth = 3 dikombinasikan dengan laju pembelajaran (learning_rate = 0.1) agar setiap pohon baru mengoreksi sisa galat (residual) dengan langkah terkontrol, serta diperkuat oleh teknik subsample = 0.8 yang mewajibkan model hanya menggunakan 80% sampel data acak per iterasi guna mencegah dependensi berlebih pada data latih tertentu.
+[633] Sementara itu, model RNN berbasis sel Gated Recurrent Unit (GRU) dirancang dengan kapasitas struktur proporsional berupa 16 unit sel tersembunyi (units = 16) untuk mengekstraksi dinamika urutan waktu dari jendela 4 minggu sebelumnya. Representasi fitur waktu tersebut kemudian diteruskan ke lapisan penghubung lanjutan berkonsentrasi 16 neuron (dense = 16) sebelum diproyeksikan menjadi nilai estimasi akhir, dengan laju pembaruan bobot awal sebesar learning_rate = 0.1 menggunakan optimizer Adam. Konfigurasi ketiga model pembelajaran mesin ini selanjutnya dikontraskan secara langsung terhadap model Baseline, yaitu model statistik non-parametrik yang memproyeksikan permintaan minggu depan sama persis dengan realisasi minggu sebelumnya (Proyeksi Lag-1) tanpa melibatkan proses optimasi matematika, yang berfungsi sebagai tolok ukur galat minimum yang wajib dilampaui.
+[634] Secara metodologis, perancangan parameter pada Tabel 3.3 ini memegang peranan krusial sebagai fondasi dasar (baseline profile) sebelum melangkah ke proses hyperparameter tuning. Seluruh parameter yang tercantum mulai dari kapasitas iterasi, kedalaman struktur, hingga laju belajar menjadi titik tolak pengujian yang terukur. Dengan adanya rancangan awal yang seragam ini, setiap lonjakan maupun penurunan akurasi pada pengujian lanjutan dapat ditelusuri penyebabnya secara objektif.
+[636] Skema Evaluasi Model
+[637] Skema evaluasi kinerja pada penelitian ini dirancang untuk memvalidasi akurasi peramalan volume permintaan pasien mingguan (patients_request) secara objektif sebelum diintegrasikan dengan modul pemantauan ketersediaan tempat tidur. Seluruh hasil estimasi model yang awalnya berada dalam skala terstandarisasi  terlebih dahulu dikonversi kembali ke skala riil pasien (inverse scaling) menggunakan nilai rata-rata () dan simpangan baku () dari data latih. Evaluasi komparatif difokuskan pada partisi data uji (Test Set, minggu 42 hingga 52) yang disimulasikan sebagai data masa depan yang belum pernah dipelajari oleh model saat proses optimasi bobot. Empat metrik statistik standar yang diintegrasikan dalam skema pengujian ini mencakup Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), Mean Absolute Percentage Error (MAPE), dan Koefisien Determinasi ().
+[638] Metrik Mean Absolute Error (MAE) berperan sebagai tolok ukur operasional utama karena merepresentasikan simpangan rata-rata riil dalam satuan fisik "jumlah pasien". Pada penelitian ini, nilai MAE digunakan langsung untuk mengukur seberapa banyak kapasitas tempat tidur tambahan atau tenaga medis cadangan yang perlu disiapkan oleh pihak rumah sakit setiap minggunya. Tujuan penggunaan MAE adalah menetapkan patokan deviasi eror yang intuitif dan mudah dipahami oleh pemangku kebijakan rumah sakit dalam merencanakan alokasi fasilitas tanpa terdistorsi oleh pembobotan kuadratik.
+[639] Metrik Root Mean Squared Error (RMSE) dimanfaatkan secara khusus untuk mendeteksi ketahanan model terhadap kesalahan prediksi berskala besar atau lonjakan pasien tak terduga (demand surge). Sifat matematis RMSE yang menguadratkan selisih galat memberikan penalti hukuman yang jauh lebih berat terhadap deviasi yang lebar, yang sering kali terjadi pada unit gawat darurat (Emergency). Dalam konteks keselamatan pasien, kesalahan prediksi yang meleset 50 pasien dalam satu minggu berisiko fatal memicu krisis kekurangan tempat tidur (bed shortage) dibandingkan galat kecil yang terdistribusi merata. Oleh karena itu, tujuan penggunaan RMSE adalah memastikan bahwa model yang dipilih memiliki stabilitas inferensi yang andal dan tidak menghasilkan kesalahan estimasi fatal pada periode krisis operasional.
+[640] Metrik Mean Absolute Percentage Error (MAPE) digunakan untuk mengevaluasi keadilan performa model di tengah ketimpangan volume pasien yang ekstrem antar empat unit layanan rumah sakit. Berdasarkan analisis data, unit ICU hanya melayani rata-rata belasan pasien per minggu, sementara unit Emergency dan General Medicine dapat melayani hingga ratusan pasien per minggu. Melalui persentase MAPE, kinerja sistem dapat dinilai secara proporsional dan adil di seluruh departemen tanpa mengabaikan unit layanan yang memiliki kapasitas tempat tidur kecil.
+[641] Metrik Koefisien Determinasi () berperan krusial dalam audit metodologi untuk memantau kualitas kecocokan model (goodness of fit) serta mendeteksi gejala overfitting antar tahapan eksperimen (run). Pada penelitian ini, perbandingan selisih nilai antara data latih dan data uji menjadi indikator utama keberhasilan proses penyesuaian hiperparameter; sebagai contoh, lonjakan latih pada XGBoost yang tidak diiringi kenaikan uji menjadi bukti terjadinya penghafalan data. Nilai Test yang positif pada model (mencapai 0,488 pada RNN) membuktikan bahwa model pembelajaran mesin berhasil menangkap hampir 50% variabilitas pola dinamika kedatangan pasien daripada sekadar menebak nilai konstan. Tujuan akhir penggunaan adalah memberikan bukti statistik yang sahih bahwa model prediktif yang dibangun layak diterapkan untuk mendukung efisiensi perencanaan rumah sakit.
+[646] IMPLEMENTASI
+[648] Sub Topik Bab 4
+[649] Penjelasan ....
+[651] Sub Topik Bab 4
+[652] Penjelasan ....
+[654] Sub Topik Bab 4
+[655] Penjelasan ....
+[658] PENGUJIAN
+[660] Sub Topik Bab 5
+[661] (Style: Report Content). Bab 5 ini berisi pembahasan dan uji coba hasil penelitian yang Anda lakukan. Berupa hasil pengujian aplikasi, jika kerja praktik/ tugas akhir Anda merupakan pengembangan aplikasi. Bisa berupa hanya pembahasan saja jika merupakan audit atau perancangan sistem informasi atau bagian ini bisa dihilangkan apabila sudah dibahas di bab sebelumnya. Sesuaikan sub-bab yang dibutuhkan, dan gunakan sub-heading sesuai dengan yang dibutuhkan.
+[663] Pengujian Black Box
+[666] Pengujian White Box
+[669] User Acceptance Test
+[672] Benchmarking
+[675] SIMPULAN DAN SARAN
+[677] Simpulan
+[678] Simpulan berisi kesimpulan berdasarkan tujuan penelitian Anda. Jelaskan dalam paragraf pengantar, kemudian langsung berikan dalam butiran-butiran yang menjawab tujuan. Jumlah simpulan diharapkan sama dengan jumlah tujuan penelitian.
+[680] Saran
+[681] Saran dapat secara garis besar berisi dua hal yaitu saran untuk pengembangan aplikasi di masa yang akan datang atau saran untuk pelaksanaan penelitian dengan lebih baik di masa yang akan datang.
+[683] DAFTAR PUSTAKA
+[685] [1]H. Vornhagen et al., “Design Practices for Data Dashboards in Health Care: Scoping Review,” 2026, JMIR Publications Inc. doi: 10.2196/77361.
+[686] [2]M. Tello et al., “Machine learning based forecast for the prediction of inpatient bed demand,” BMC Med. Inform. Decis. Mak., vol. 22, no. 1, Dec. 2022, doi: 10.1186/s12911-022-01787-9.
+[687] [3]B. M. Porto and F. S. Fogliatto, “Enhanced forecasting of emergency department patient arrivals using feature engineering approach and machine learning,” BMC Med. Inform. Decis. Mak., vol. 24, no. 1, Dec. 2024, doi: 10.1186/s12911-024-02788-6.
+[688] [4]L. Zhou, Q. Zhu, Q. Chen, P. Wang, and H. Huang, “Predicting hospital outpatient volume using XGBoost: a machine learning approach,” Sci. Rep., vol. 15, no. 1, Dec. 2025, doi: 10.1038/s41598-025-01265-y.
+[689] [5]N. Purwati, W. H. Pramujati, S. Syakur, and E. Safitri, “Prediksi Pasien Pusat Kesehatan Masyarakat Menggunakan Machine Learning,” Jurnal Sistem dan Teknologi Informasi (JustIN), vol. 12, no. 3, p. 578, Jul. 2024, doi: 10.26418/justin.v12i3.80135.
+[690] [6]W. Zhu, “Hospital Beds Management,” 2025, Kaggle. doi: 10.34740/KAGGLE/DS/8395374.
+[691] [7]A. Sarikaya, M. Correll, L. Bartram, M. Tory, and D. Fisher, “What Do We Talk About When We Talk About Dashboards?,” IEEE Trans. Vis. Comput. Graph., vol. 25, no. 1, pp. 682–692, 2019, doi: 10.1109/TVCG.2018.2864903.
+[692] [8]L. Breiman, “Random Forests,” vol. 45, pp. 5–32, Apr. 2001.
+[693] [9]T. Susnjak and P. Maddigan, “Forecasting patient demand at urgent care clinics using explainable machine learning,” CAAI Trans. Intell. Technol., vol. 8, no. 3, pp. 712–733, Sep. 2023, doi: 10.1049/cit2.12258.
+[694] [10]F. Zeinali et al., “Predicting emergency department disposition using machine learning and large language models to support proactive capacity management: a multicenter retrospective study,” BMC Emerg. Med., vol. 26, no. 1, Dec. 2026, doi: 10.1186/s12873-026-01487-x.
+[695] [11]M. Y. Khan, A. Qayoom, M. S. Nizami, M. S. Siddiqui, S. Wasi, and S. M. K. U. R. Raazi, “Automated Prediction of Good Dictionary EXamples (GDEX): A Comprehensive Experiment with Distant Supervision, Machine Learning, and Word Embedding-Based Deep Learning Techniques,” Complexity, vol. 2021, 2021, doi: 10.1155/2021/2553199.
+[696] [12]T. Chen and C. Guestrin, “XGBoost: A scalable tree boosting system,” in Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, Association for Computing Machinery, Aug. 2016, pp. 785–794. doi: 10.1145/2939672.2939785.
+[697] [13]J. Wang, N. M. Shahani, X. Zheng, J. Hongwei, and X. Wei, “Machine learning-based analyzing earthquake-induced slope displacement,” PLoS One, vol. 20, no. 2 February, Feb. 2025, doi: 10.1371/journal.pone.0314977.
+[698] [14]E. Kutafina, I. Bechtold, K. Kabino, and S. M. Jonas, “Recursive neural networks in hospital bed occupancy forecasting,” BMC Med. Inform. Decis. Mak., vol. 19, no. 1, Mar. 2019, doi: 10.1186/s12911-019-0776-1.
+[699] [15]GeeksForGeeks, “Recurrent Neural Networks in R,” GeeksForGeeks. Accessed: Oct. 25, 2026. [Online]. Available: https://www.geeksforgeeks.org/r-language/recurrent-neural-networks-in-r/
+[700] [16]P. Sitthiprawiat, B. Wittayachamnankul, W. Sirikul, and K. Laohavisudhi, “Development and internal validation of an AI-based emergency triage model for predicting critical outcomes in emergency department,” Sci. Rep., vol. 15, no. 1, Dec. 2025, doi: 10.1038/s41598-025-17180-1.
+[701]  
+[703] KODE PROGRAM
+[705]  NAMA LAMPIRAN
+[706] NAMA LAMPIRAN
+[707] RIWAYAT HIDUP PENULIS
+[709] Riwayat hidup dibuat dengan baik dan benar meliputi hal-hal berikut ini:Pas fotoformal resmiPas fotoformal resmi
+[710] Pas foto
+[711] formal resmi
+[712] Pas foto
+[713] formal resmi
+[714] Identitas diri
+[715] Riwayat pendidikan
+[716] Riwayat pekerjaan
+[717] Organisasi yang pernah diikuti
+[718] Prestasi yang pernah diraih
+[719] Hasil karya yang pernah dibuat
+[720] Sertifikat (contohnya: SAP, CISCO, Microsoft, keikutsertaan seminar, konferensi, panitia, dll.)

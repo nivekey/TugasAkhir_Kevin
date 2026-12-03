@@ -1,0 +1,24 @@
+{
+  "window": 4,
+  "test_start_week": 42,
+  "val_weeks": 6,
+  "seq_features": [
+    "patients_request",
+    "patients_admitted",
+    "available_beds"
+  ],
+  "static_features": [
+    "available_beds_t",
+    "service_emergency",
+    "service_general_medicine",
+    "service_surgery"
+  ],
+  "y_mean": 58.76612854003906,
+  "y_std": 57.75967025756836,
+  "n_rows": {
+    "train": 124,
+    "val": 24,
+    "test": 44
+  },
+  "data_hash": "45df8f6ed484e2006fb4fcd9e09795a88629d524affefdd450c67c558691c085"
+}

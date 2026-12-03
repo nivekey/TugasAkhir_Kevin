@@ -1,0 +1,235 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   RS MARANATHA — BENTO BOX ANALYTICS SYSTEM
+   Font: Poppins (Clean, Friendly, Modern, Geometric)
+   Style: Bento Box (Rounded 18px, Soft Border, High Whitespace, Clear Hierarchy)
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ── Global Typography & Reset ─────────────────────────────────────────── */
+html, body, [class*="st-"] {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+}
+
+#MainMenu, header, footer {
+    visibility: hidden !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.stApp {
+    background-color: #f8fafc !important;
+}
+
+.block-container {
+    padding-top: 2rem !important;
+    padding-bottom: 3.5rem !important;
+    max-width: 1320px !important;
+}
+
+/* ── Top Header Bento Bar (No Fluff) ───────────────────────────────────── */
+.bento-header {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.bento-header-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.bento-logo-chip {
+    width: 42px;
+    height: 42px;
+    background: #0a5c36;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    letter-spacing: 0.04em;
+}
+
+.bento-header-title {
+    font-size: 19px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+.bento-header-subtitle {
+    font-size: 12px;
+    font-weight: 400;
+    color: #64748b;
+    margin: 2px 0 0 0;
+}
+
+.bento-header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    background: #f1f5f9;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #475569;
+}
+
+/* ── Modern Pill Tabs ──────────────────────────────────────────────────── */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: #f1f5f9;
+    padding: 6px;
+    border-radius: 14px;
+    border: none;
+    margin-bottom: 24px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 10px;
+    padding: 9px 20px;
+    font-weight: 500;
+    font-size: 13px;
+    background-color: transparent;
+    border: none;
+    color: #64748b !important;
+    transition: all 0.2s ease;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    color: #0a5c36 !important;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.stTabs [data-baseweb="tab"][aria-selected="true"] {
+    background-color: #ffffff !important;
+    color: #0a5c36 !important;
+    font-weight: 600 !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+.stTabs [data-baseweb="tab-highlight"],
+.stTabs [data-baseweb="tab-border"] {
+    display: none;
+}
+
+/* ── Granularity / Scope Radio Bar ─────────────────────────────────────── */
+div[data-testid="stRadio"] > div {
+    gap: 8px;
+    background: #ffffff;
+    padding: 6px 10px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 20px;
+}
+
+div[data-testid="stRadio"] label {
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    color: #475569 !important;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+/* ── Metric Box Styling ────────────────────────────────────────────────── */
+div[data-testid="stMetric"] {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 16px !important;
+    padding: 20px 22px !important;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.02) !important;
+}
+
+div[data-testid="stMetric"]:hover {
+    border-color: #cbd5e1 !important;
+}
+
+div[data-testid="stMetric"] label {
+    color: #64748b !important;
+    font-weight: 500 !important;
+    font-size: 12px !important;
+    letter-spacing: 0.01em;
+    margin-bottom: 6px !important;
+}
+
+div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+    font-weight: 700 !important;
+    font-size: 27px !important;
+    color: #0f172a !important;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+}
+
+div[data-testid="stMetric"] [data-testid="stMetricDelta"] {
+    font-weight: 500 !important;
+    font-size: 12px !important;
+    margin-top: 6px !important;
+}
+
+/* ── Plotly Containers (Clean Card with generous margin) ───────────────── */
+.stPlotlyChart {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 16px 20px 12px 20px;
+    margin-bottom: 16px;
+}
+
+/* ── Form Controls & Selectboxes ───────────────────────────────────────── */
+.stSelectbox label, .stSlider label {
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #334155 !important;
+    margin-bottom: 6px;
+}
+
+div[data-baseweb="select"] > div {
+    border-radius: 10px !important;
+    border-color: #cbd5e1 !important;
+    font-size: 13px !important;
+    background: #ffffff !important;
+}
+
+div[data-baseweb="select"] > div:focus-within {
+    border-color: #0a5c36 !important;
+    box-shadow: 0 0 0 1px #0a5c36 !important;
+}
+
+/* ── Data Tables ───────────────────────────────────────────────────────── */
+.stDataFrame {
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-top: 8px;
+}
+
+/* ── Section Title (Concise) ───────────────────────────────────────────── */
+.section-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0f172a;
+    margin: 16px 0 12px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
