@@ -5,13 +5,20 @@
   "seq_features": [
     "patients_request",
     "patients_admitted",
-    "available_beds"
+    "available_beds",
+    "patients_refused"
   ],
   "static_features": [
     "available_beds_t",
+    "req_mean_4w",
+    "req_std_4w",
+    "req_diff_1w",
     "service_emergency",
     "service_general_medicine",
-    "service_surgery"
+    "service_surgery",
+    "event_donation",
+    "event_flu",
+    "event_strike"
   ],
   "y_mean": 58.76612854003906,
   "y_std": 57.75967025756836,
@@ -20,5 +27,5 @@
     "val": 24,
     "test": 44
   },
-  "data_hash": "45df8f6ed484e2006fb4fcd9e09795a88629d524affefdd450c67c558691c085"
+  "data_hash": "17f2ad3d53ddb0d045b0c5627f7d391b9b723e1b2f2d01f2151896970393b096"
 }
