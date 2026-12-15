@@ -1,7 +1,7 @@
 {
   "window": 4,
-  "test_start_week": 42,
-  "val_weeks": 6,
+  "test_start_week": 43,
+  "val_weeks": 0,
   "seq_features": [
     "patients_request",
     "patients_admitted",
@@ -20,12 +20,11 @@
     "event_flu",
     "event_strike"
   ],
-  "y_mean": 58.76612854003906,
-  "y_std": 57.75967025756836,
+  "y_mean": 58.3815803527832,
+  "y_std": 54.00413513183594,
   "n_rows": {
-    "train": 124,
-    "val": 24,
-    "test": 44
+    "train": 152,
+    "test": 40
   },
-  "data_hash": "17f2ad3d53ddb0d045b0c5627f7d391b9b723e1b2f2d01f2151896970393b096"
+  "data_hash": "c276be58cdb6e31a4354f703701a754efddb68c530b312bdfed71b92c89ac3cc"
 }

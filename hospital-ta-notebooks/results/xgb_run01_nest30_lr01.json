@@ -1,0 +1,55 @@
+{
+  "model": "xgb",
+  "run_id": "run01_nest30_lr01",
+  "tahap": "tahap1_iterasi",
+  "parent_run": null,
+  "seed": 11,
+  "params": {
+    "n_estimators": 30,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "n_jobs": 1,
+    "min_child_weight": 3,
+    "tree_method": "exact",
+    "eval_metric": "rmse"
+  },
+  "settings": {
+    "window": 4,
+    "test_start_week": 43,
+    "val_weeks": 0,
+    "n_estimators": 30
+  },
+  "data_hash": "c276be58cdb6e31a4354f703701a754efddb68c530b312bdfed71b92c89ac3cc",
+  "metrics": {
+    "train": {
+      "MAE": 11.392058196820711,
+      "RMSE": 17.809619792511405,
+      "MAPE": 30.163384739313386,
+      "R2": 0.891243485230211
+    },
+    "test": {
+      "MAE": 30.073025608062743,
+      "RMSE": 42.25393452830745,
+      "MAPE": 42.95017545638623,
+      "R2": 0.5850952634786992
+    }
+  },
+  "test_mae_per_service": {
+    "ICU": 15.879250717163085,
+    "emergency": 54.407301330566405,
+    "general_medicine": 35.49153709411621,
+    "surgery": 14.514013290405273
+  },
+  "seconds": 0.08,
+  "env": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "tensorflow": "2.22.0rc0"
+  }
+}

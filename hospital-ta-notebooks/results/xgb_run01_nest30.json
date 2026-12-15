@@ -7,46 +7,42 @@
   "params": {
     "n_estimators": 30,
     "max_depth": 3,
-    "learning_rate": 0.1,
+    "learning_rate": 0.03,
     "subsample": 0.8,
-    "colsample_bytree": 1,
+    "colsample_bytree": 0.8,
     "n_jobs": 1,
-    "tree_method": "hist"
+    "min_child_weight": 3,
+    "tree_method": "exact",
+    "eval_metric": "rmse"
   },
   "settings": {
     "window": 4,
-    "test_start_week": 42,
-    "val_weeks": 6,
+    "test_start_week": 43,
+    "val_weeks": 0,
     "n_estimators": 30
   },
-  "data_hash": "17f2ad3d53ddb0d045b0c5627f7d391b9b723e1b2f2d01f2151896970393b096",
+  "data_hash": "c276be58cdb6e31a4354f703701a754efddb68c530b312bdfed71b92c89ac3cc",
   "metrics": {
     "train": {
-      "MAE": 9.625896961458269,
-      "RMSE": 14.123202472188286,
-      "MAPE": 27.42614545637949,
-      "R2": 0.9402115900893706
-    },
-    "val": {
-      "MAE": 16.28665558497111,
-      "RMSE": 24.069769687796125,
-      "MAPE": 32.77893474598352,
-      "R2": 0.37245486051905363
+      "MAE": 21.328035806354723,
+      "RMSE": 33.279169637624854,
+      "MAPE": 75.1532273921265,
+      "R2": 0.6202559756477997
     },
     "test": {
-      "MAE": 27.963770606301047,
-      "RMSE": 41.43465390652912,
-      "MAPE": 36.03839080474411,
-      "R2": 0.5763364803141009
+      "MAE": 36.318376016616824,
+      "RMSE": 52.35279138578369,
+      "MAPE": 59.70998292154791,
+      "R2": 0.3630669745113103
     }
   },
   "test_mae_per_service": {
-    "ICU": 7.436601465398615,
-    "emergency": 54.848975441672586,
-    "general_medicine": 33.91005498712713,
-    "surgery": 15.65945053100586
+    "ICU": 23.239480018615723,
+    "emergency": 61.974108123779295,
+    "general_medicine": 43.68750991821289,
+    "surgery": 16.372406005859375
   },
-  "seconds": 0.06,
+  "seconds": 0.1,
   "env": {
     "python": "3.14.6",
     "platform": "Windows-11-10.0.26300-SP0",
